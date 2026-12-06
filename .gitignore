@@ -1,0 +1,9 @@
+# Java combiled files
+*.class
+
+#IDE and editor files
+.edea/
+.vscode/
+
+#Operating system files
+.DS_store
